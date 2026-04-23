@@ -1,0 +1,29 @@
+## Arquivos e Pastas do .NET MAUI
+bin/
+obj/
+[Oo]bj/
+[Bb]in/
+
+## Visual Studio
+.vs/
+*.user
+*.suo
+*.sln.docstates
+
+## Pacotes e Recursos
+/packages
+project.lock.json
+*.nuget.props
+*.nuget.targets
+/Resources/Raw/
+!/Resources/Raw/.*
+
+## Chaves de Assinatura (Segurança)
+*.p12
+*.pfx
+*.keystore
+
+## Outros
+.DS_Store
+Thumbs.db
+appsettings.local.json
